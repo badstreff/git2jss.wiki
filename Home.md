@@ -1,1 +1,1 @@
-Welcome to the git2jss wiki!
+Check out the getting started page in the README.md for a quick how-to
