@@ -27,3 +27,5 @@ An example can be found in `scripts/templates/sample_script.xml`, each template 
   <os_requirements/>
 </script>
 ```
+
+The above template when named correctly will create a script name 'Apply Software Updates' in the jss, place it in the scripts category (note this category must already exist), and add a note as to who it was created by. Some of the other fields are left blank and this is fine, but I do want to point out if a template is used it is an all or nothing deal meaning if you have something populated in the jss but blank in the template it will now be blank in the JSS.
