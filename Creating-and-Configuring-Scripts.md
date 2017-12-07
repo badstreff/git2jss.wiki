@@ -17,15 +17,42 @@ An example can be found in `scripts/templates/sample_script.xml`, each template 
 
 ```
 <script>
-  <name>Apply Software Updates</name>
-  <category>Scripts</category>
-  <filename></filename>
-  <info/>
-  <notes>Created By: Adam Furbee</notes>
-  <priority>After</priority>
-  <parameters/>
-  <os_requirements/>
+	<name>Apply Software Updates</name>
+	<category>Scripts</category>
+	<info></info>
+	<notes>Created By: Adam Furbee</notes>
+	<priority>After</priority>
+	<os_requirements/>
+	<parameters>
+		<parameter4></parameter4>
+		<parameter5></parameter5>
+		<parameter6></parameter6>
+		<parameter7></parameter7>
+		<parameter8></parameter8>
+		<parameter9></parameter9>
+		<parameter10></parameter10>
+		<parameter11></parameter11>
+	</parameters>
+	<os_requirements/>
+	<script_contents/>
 </script>
+
 ```
 
-The above template when named correctly will create a script name 'Apply Software Updates' in the jss, place it in the scripts category (note this category must already exist), and add a note as to who it was created by. Some of the other fields are left blank and this is fine, but I do want to point out if a template is used it is an all or nothing deal meaning if you have something populated in the jss but blank in the template it will now be blank in the JSS.
+The above template when named correctly will create a script name 'Apply Software Updates' in the jss, place it in the scripts category (note this category must already exist git2jss will fail if its not), and add a note as to who it was created by. Some of the other fields are left blank and this is fine, but I do want to point out if a template is used it is an all or nothing deal meaning if you have something populated in the jss but blank in the template it will now be blank in the JSS.
+
+### Important Notes
+git2JSS will fail if you've put special characters in.
+```
+Name	Character	
+quot	"	
+amp	&	
+apos	'	
+lt	>
+gt	>
+```
+As an example
+
+> **<name>Install & Update</name>** will fail
+>
+> **<name>Install `&amp;` Update</name>** will not
