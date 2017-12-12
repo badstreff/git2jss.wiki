@@ -12,7 +12,7 @@ Before you can use the included pre-push hook you must setup your keychain, this
 `security add-generic-password -l git2jss-prod -a <username> -s <jssdev_url> -w <password>`
 
 ## Setup pre-push Symlink
-cd to the git directory and run the following command: `ln -s ../../hooks/pre-push .git/hooks/` to create the symlink for the pre-hook. This will allow you to modify the hook and keep it in version control. Run `git push` to test run the pre-push which will push to dev only if you copied it directly from the master branch, the pre-push will run even if there are no changes to be pushed.
+cd to the project root directory and run the following command: `ln -s ../../hooks/pre-push .git/hooks/` to create the symlink for the pre-hook. This will allow you to modify the hook and keep it in version control. Run `git push` to test run the pre-push which will push to dev only if you copied it directly from the master branch, the pre-push will run even if there are no changes to be pushed.
 
 Below is an example that will push to dev and if successful continue pushing to prod then push the actual repo to your remote.
 ```
