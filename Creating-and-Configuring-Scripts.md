@@ -1,5 +1,5 @@
 # Basic Script Uploading
-Place a script in the scripts directory and run `./sync.py --url https://your.jss.com:8443 --username git2jss_admin --password your_password_here`. This will upload each script in the scripts directory to the JSS with the default name being the file name.
+Place a script in the scripts directory and run `./sync.py --url https://your.jss.com:8443 --username git2jss_admin --password your_password_here --limit amount_of_connections_here`. This will upload each script in the scripts directory to the JSS with the default name being the file name.
 
 The only information that is updated when doing this is the script content, if the script already exists in the JSS and has other information populated such as parameters, info, etc... This information will be retained in the JSS unless a template has been created.
 
