@@ -10,5 +10,7 @@ _E.G. --username jsmith_
 _E.G. --password git2jss_   
 
 `--limit` - This sets a limit on the amount of connections git2jss can make to your JamfPro per a minute
+
 `--verbose` - Provides a verbose output of git2jss, useful for debugging
+
 `--do_not_verify_ssl` - Disables SSL verification on git2jss. This is useful for self signed environments or environments where you are the CA. By default git2jss verifies ssl.
