@@ -5,7 +5,7 @@
 3. Run `python -m pip install -r requirements.txt`
 4. Run `./sync.py --url https://your.jss.com:8443 --username git2jss_admin --password your_password_here`
 
-*Additional information can be found in the [Wiki](https://github.com/BadStreff/git2jss/wiki)*
+*Additional information can be found on the left*
 
 
 ### Prerequisites
