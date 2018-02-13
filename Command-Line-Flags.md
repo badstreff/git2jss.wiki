@@ -5,7 +5,7 @@
 > E.G.    
 > --url https://your.jss.com:8443
  
-`--username` - A username to login and make changes.`   
+`--username` - A username to login and make changes.    
 > E.G.   
 > --username jsmith
 
