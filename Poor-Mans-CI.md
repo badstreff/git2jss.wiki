@@ -48,9 +48,9 @@ DEV_URL=`security find-generic-password -l "git2jss-dev" -g 2>&1 | grep 'svce' |
 DEV_ACCT=`security find-generic-password -l "git2jss-dev" -g 2>&1 | grep 'acct' | cut -d \" -f 4`
 DEV_PASS=`security find-generic-password -l "git2jss-dev" -w`
 
-PROD_URL=`security find-generic-password -l "git2jss-dev" -g 2>&1 | grep 'svce' | cut -d \" -f 4`
-PROD_ACCT=`security find-generic-password -l "git2jss-dev" -g 2>&1 | grep 'acct' | cut -d \" -f 4`
-PROD_PASS=`security find-generic-password -l "git2jss-dev" -w`
+PROD_URL=`security find-generic-password -l "git2jss-prod" -g 2>&1 | grep 'svce' | cut -d \" -f 4`
+PROD_ACCT=`security find-generic-password -l "git2jss-prod" -g 2>&1 | grep 'acct' | cut -d \" -f 4`
+PROD_PASS=`security find-generic-password -l "git2jss-prod" -w`
 
 branch=$(git symbolic-ref HEAD | sed -e 's,.*/\(.*\),\1,')
 
