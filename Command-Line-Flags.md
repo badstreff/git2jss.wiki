@@ -1,14 +1,3 @@
-Example: Setting up Ping Federate (PF) to use with Jenkins
-----------------
-
-1. Create a new connection in PingFederate 
-  * Do not select a template
-2. Under Connection Type Select **Browser SSO Profiles**
-  * Protocol: Saml 2.0
-  * <insert image here>
-3. The Next section will be connection settings you can leave this as default
-
-
 # Git2JSS has a few flags.
 
 `--url` - Your JamfPro's domain. This includes https and the port.   
