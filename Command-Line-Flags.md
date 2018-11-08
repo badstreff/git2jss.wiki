@@ -29,4 +29,4 @@ _This Flag does not require a value_
 `--ovewrite` Overwrites all scripts and EA's
 _This Flag does not require a value_ 
 
-``--jenkins``` write to a Jenkins file:jenkins.properties with $scripts and $eas and compare $GIT_PREVIOUS_COMMIT with $GIT_COMMIT
+`--jenkins` write to a Jenkins file:jenkins.properties with $scripts and $eas and compare $GIT_PREVIOUS_COMMIT with $GIT_COMMIT
